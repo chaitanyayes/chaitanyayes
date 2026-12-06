@@ -129,3 +129,11 @@ Scrapes trending reels, scores them against a rubric learned from the **top 150 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chaitanyayes&theme=tokyo-night&hide_border=true" alt="Contribution graph"/>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chaitanyayes/chaitanyayes/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chaitanyayes/chaitanyayes/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/chaitanyayes/chaitanyayes/output/github-snake.svg" />
+  </picture>
+</p>
